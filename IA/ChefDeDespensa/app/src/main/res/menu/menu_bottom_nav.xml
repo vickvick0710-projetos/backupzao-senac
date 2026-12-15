@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_despensa"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Despensa" />
+    <item
+        android:id="@+id/nav_receitas"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Receitas" />
+    <item
+        android:id="@+id/nav_preferencias"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Preferências" />
+</menu>

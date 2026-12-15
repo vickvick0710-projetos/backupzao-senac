@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex01</title>
+    <style>
+        body{
+            background-color: #011627;
+            color: #ececec;
+            display: flex;
+            justify-content: center;
+        }
+        h1{
+            font-size: 50px;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Calculadora de Logística</h1>
+</body>
+<script>
+    var caixa1 = Number(prompt("Qual o peso da caixa 1 em kg: "))
+    var caixa2 = Number(prompt("Qual o peso da caixa 2 em kg: "))
+    var caixa3 = Number(prompt("Qual o peso da caixa 3 em kg: "))
+    var pesoTotal = caixa1 + caixa2 + caixa3
+
+    //emitindo mensagem
+    alert(`O peso total da carga é ${pesoTotal} kg!`)
+
+    //emitindo mensagem no console
+    console.log(`Peso total calculado com sucesso! Peso total da carga é ${pesoTotal}kg!`)
+</script>
+</html>

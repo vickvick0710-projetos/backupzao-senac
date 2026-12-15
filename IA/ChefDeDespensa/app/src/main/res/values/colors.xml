@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores da Marca e Identidade Visual (Google Stitch Tokens) -->
+    <color name="primary_forest_green">#236B43</color>
+    <color name="primary_dark">#00522D</color>
+    <color name="primary_light">#A0E9B7</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Cores de Acento / CTA (Terracota / Apetite) -->
+    <color name="secondary_terracotta">#E06A3B</color>
+    <color name="secondary_dark">#A33E11</color>
+    <color name="secondary_light">#FFDBCF</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Superfícies e Fundo -->
+    <color name="app_background">#F7F9F6</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_variant">#DEE4DC</color>
+    <color name="outline_border">#E1E4DE</color>
+
+    <!-- Tipografia e Textos Neutros -->
+    <color name="text_primary">#171D18</color>
+    <color name="text_secondary">#404941</color>
+    <color name="text_muted">#707A71</color>
+
+    <!-- Semáforo de Validade (Zero Desperdício) -->
+    <!-- Crítico (Vence em até 2 dias) -->
+    <color name="badge_critical_bg">#FFECEB</color>
+    <color name="badge_critical_text">#D32F2F</color>
+
+    <!-- Atenção (Vence em 3 a 5 dias) -->
+    <color name="badge_warning_bg">#FFF8E1</color>
+    <color name="badge_warning_text">#F57C00</color>
+
+    <!-- Confortável / Seguro (> 5 dias) -->
+    <color name="badge_safe_bg">#E8F5E9</color>
+    <color name="badge_safe_text">#2E7D32</color>
+
+    <!-- Vencido -->
+    <color name="badge_expired_bg">#E0E0E0</color>
+    <color name="badge_expired_text">#616161</color>
+</resources>

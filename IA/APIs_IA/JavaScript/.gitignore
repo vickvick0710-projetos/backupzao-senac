@@ -1,0 +1,8 @@
+# Ignorar dependências
+node_modules/
+
+# IGNORAR ARQUIVOS DE AMBIENTE (Crucial!)
+.env
+
+# Ignorar logs de erro
+npm-debug.log

@@ -1,0 +1,11 @@
+Patrimonio,Equipamento,Laboratorio,Status,Ultima_Manutencao
+SNC-001,Projetor Epson,Lab Maker,Operacional,2026-05-10
+SNC-002,Projetor Epson,Lab 01,Em Manutenção,2026-08-12
+SNC-003,Notebook Dell,Lab 02,Operacional,2026-01-15
+SNC-004,Notebook Dell,Lab 02,Operacional,2026-01-15
+SNC-005,Ar Condicionado,Lab Maker,Operacional,2025-11-20
+SNC-006,Kit Arduino Uno,Lab Maker,Descartado,2026-07-01
+SNC-007,Impressora 3D,Lab Maker,Em Manutenção,2026-08-15
+SNC-008,Switch Cisco,Sala Servidores,Operacional,2026-06-30
+SNC-009,Notebook HP,Lab 01,Operacional,2026-02-10
+SNC-010,Notebook HP,Lab 01,Em Manutenção,2026-08-01

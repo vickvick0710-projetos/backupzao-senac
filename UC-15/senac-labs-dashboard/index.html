@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SenacLabs - Gestão de Inventário</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- CDNs: PapaParse e Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="d-flex" id="wrapper">
+    <!-- Sidebar -->
+    <aside class="bg-dark text-white p-3 sidebar" style="min-width: 240px; min-height: 100vh;">
+      <h4 class="text-warning mb-4">🖥️ SenacLabs</h4>
+      <nav class="nav flex-column gap-2">
+        <a class="nav-link active text-white bg-primary rounded" href="#">📊 Dashboard</a>
+        <a class="nav-link text-white-50" href="#">📦 Equipamentos</a>
+        <a class="nav-link text-white-50" href="#">🛠️ Manutenções</a>
+        <a class="nav-link text-white-50" href="#">📍 Laboratórios</a>
+      </nav>
+      <div class="mt-auto pt-4 border-top border-secondary fs-7 text-white-50">
+        <p class="m-0">Unidade SAJ</p>
+        <small>Coordenação de TI</small>
+      </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="container-fluid p-4 bg-light">
+      <!-- Topbar -->
+      <header class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+          <h2 class="text-primary fw-bold mb-0">Painel de Controle de Infraestrutura</h2>
+          <small class="text-muted">SENAC Santo Antônio de Jesus</small>
+        </div>
+        <span class="badge bg-primary fs-6">Fonte: CSV Assíncrono</span>
+      </header>
+
+      <!-- Section: KPIs (Cards Executivos) -->
+      <section class="row g-3 mb-4">
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card border-0 shadow-sm border-start border-4 border-primary h-100 p-3">
+            <span class="text-muted fw-bold small">TOTAL DE ATIVOS</span>
+            <div class="fs-2 fw-bold text-dark mt-1" id="kpiTotal">0</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card border-0 shadow-sm border-start border-4 border-success h-100 p-3">
+            <span class="text-muted fw-bold small">OPERACIONAIS</span>
+            <div class="fs-2 fw-bold text-success mt-1" id="kpiOperacionais">0</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card border-0 shadow-sm border-start border-4 border-warning h-100 p-3">
+            <span class="text-muted fw-bold small">EM MANUTENÇÃO</span>
+            <div class="fs-2 fw-bold text-warning mt-1" id="kpiManutencao">0</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card border-0 shadow-sm border-start border-4 border-danger h-100 p-3">
+            <span class="text-muted fw-bold small">DESCARTADOS</span>
+            <div class="fs-2 fw-bold text-danger mt-1" id="kpiDescartados">0</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Dashboard de Gráficos -->
+      <section class="row g-3">
+        <!-- Gráfico 1: Status -->
+        <div class="col-12 col-lg-6">
+          <div class="card border-0 shadow-sm p-3 h-100">
+            <h5 class="card-title fw-bold text-secondary mb-3">Saúde dos Equipamentos</h5>
+            <div class="chart-container">
+              <canvas id="chartStatus"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gráfico 2: Problemas por Lab -->
+        <div class="col-12 col-lg-6">
+          <div class="card border-0 shadow-sm p-3 h-100">
+            <h5 class="card-title fw-bold text-secondary mb-3">Concentração de Falhas por Lab</h5>
+            <div class="chart-container">
+              <canvas id="chartLabs"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gráfico 3: Histórico Temporal -->
+        <div class="col-12">
+          <div class="card border-0 shadow-sm p-3 h-100">
+            <h5 class="card-title fw-bold text-secondary mb-3">Evolução Temporal das Ocorrências</h5>
+            <div class="chart-container-large">
+              <canvas id="chartTempo"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

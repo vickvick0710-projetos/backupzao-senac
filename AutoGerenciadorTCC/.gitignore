@@ -1,0 +1,20 @@
+# Dependencies
+node_modules
+p-lock.json
+
+# Production build (pastas ignoradas, exceto dist para deploy)
+# dist
+
+# Environment variables
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Binary
+.DS_Store
+.vercel

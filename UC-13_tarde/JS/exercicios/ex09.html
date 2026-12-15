@@ -1,0 +1,75 @@
+<!-- Crie uma página html com uma lâmpada (img) -->
+<!-- Quando clicar na lâmpada ela vai acender (mudar para a img lâmpada acessa) -->
+<!-- E quando clicar novamente , el vai apagar e mudar para a lâmpada apagada  -->
+
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liga/Desliga a Lâmpada</title>
+    <style>
+      .container-imagens {
+        position: relative;
+        width: 200px;
+        height: 200px;
+        margin: 50px auto;
+        cursor: pointer; /* Transforma a seta do mouse em mãozinha */
+      }
+
+      .container-imagens img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        transition: opacity 0.3s ease; /* Transição suave ao clicar */
+      }
+
+
+      /* Camada 2: A lâmpada acesa começa invisível */
+      .img-meio {
+        z-index: 2;
+        opacity: 0;
+      }
+
+      /* Camada 3: A lâmpada apagada começa visível */
+      .img-fundo {
+        z-index: 1;
+        opacity: 1;
+      }
+
+      /* Estado "Ligado": Quando o container tiver a classe .ligada */
+      .container-imagens.ligada .img-meio {
+        opacity: 1; /* Mostra a acesa */
+      }
+
+      .container-imagens.ligada .img-fundo {
+        opacity: 0; /* Esconde a apagada */
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Adicionamos um ID para o JavaScript conseguir encontrar o container -->
+    <div class="container-imagens" id="interacao-lampada">
+      <img src="img/Lampada_Acessa.png" alt="lâmpada acessa" class="img-meio" />
+      <img
+        src="img/Lampada_Apagada.png"
+        alt="lâmpada apagada"
+        class="img-fundo"
+      />
+    </div>
+  </body>
+
+  <script>
+    // 1. Seleciona o container das imagens
+    const caixaLampada = document.getElementById("interacao-lampada");
+
+    // 2. Escuta o evento de clique no container
+    caixaLampada.addEventListener("click", function () {
+      // toggle: se a classe 'ligada' não existir, ele adiciona. Se já existir, ele remove.
+      caixaLampada.classList.toggle("ligada");
+    });
+  </script>
+</html>

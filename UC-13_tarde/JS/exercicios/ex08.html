@@ -1,0 +1,112 @@
+    '<!doctype html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Formulários</title>
+        <style>
+        body {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+        }
+
+        #form-motorista{
+                background-color: #011627;
+                padding: 20px;
+                border-radius: 5px;
+                color: aliceblue;
+        }
+
+        .campo{
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+        }
+
+        .campo label{
+                margin: 0;
+        }
+
+        .campo input{
+                margin-top: -10px;
+                margin-bottom: 15px;
+                padding: 8px;
+                border: none;
+                border-radius: 10px;
+        }
+        button{
+            width: 100%;
+            text-align: center;
+            padding: 5px;
+            border-radius: 5px;
+            border: none;
+            font-weight: 500;
+        }
+
+        button:hover{
+            background-color: chocolate;
+            color: beige;
+        }
+        </style>
+    </head>
+    <body>
+    <form id="form-motorista">
+            <div class="campo">
+                <label>Nome do motorista</label>
+                <input type="text" id="nome-motorista" placeholder="Seu Nome">
+                <span class="erro" id="erro-nome"></span>
+            </div>
+            <div class="campo">
+                <label>Placa do veículo</label>
+                <input type="text" id="placa-veiculo" placeholder="Ex: ABCD1E23">
+                <span class="erro" id="erro-placa"></span>
+            </div>
+
+            <button type="submit">Cadastrar Rota</button>
+    </form>
+    <script>
+            const form = document.querySelector("#form-motorista");
+
+            form.addEventListener('submit', () => {
+                //impedir o comportamento padrão
+                event.preventDefault() //impede a pagina de recarregar
+
+                //capturar dos inputs e os spans de erro
+                const inputNome = document.querySelector("#nome-motorista");
+                const inputPlaca = document.querySelector("#placa-veiculo");
+
+                const erroNome = document.querySelector("#erro-nome");
+                const erroPlaca = document.querySelector("#erro-placa");
+
+                //Resetar estilo de erros anteriores
+                erroNome.innerText = ' '
+                erroPlaca.innerText = ' '
+                inputNome.style.borderColor = '#ccc'
+
+                //validação do nome          
+                let formularioValido = true
+                if(inputNome. value.trim() === " " || inputNome.value.length < 2){
+                    erroNome.innerText = "Por favor, digite um nome válido (minímo 2 letras)!"
+                    inputNome.style.borderColor = 'red'
+                    formularioValido = false
+                }
+                
+                //validação da placa
+                if(inputPlaca. value.trim().length !== 7){
+                    erroPlaca.innerText = "A placa deve conter 7 caracteres!"
+                    inputPlaca.style.borderColor = 'red'
+                    formularioValido = false
+                }
+
+                //Validão
+                if(formularioValido){
+                    alert("Sucesso! O veículo foi cadastrado. Pode fazer entrega na Shoppe!")
+                    form.reset() //limpa os campos
+                }
+            })
+    </script>
+    </html>
+'

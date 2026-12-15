@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Diagnóstico - Co.Nexo (Gestão Operacional)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0056b3;
+            --primary-light: #e6f0fa;
+            --accent: #ff6b6b;
+            --success: #28a745;
+            --warning: #ffc107;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-main: #212529;
+            --text-muted: #6c757d;
+            --border: #dee2e6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0056b3, #003d82);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--primary);
+        }
+
+        .stat-card h3 {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .stat-card .value {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px;
+        }
+
+        th {
+            background-color: var(--primary-light);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        .quote-box {
+            background: #fff8f8;
+            border-left: 4px solid var(--accent);
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin: 10px 0;
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-chart-line"></i> Relatório de Imersão e Diagnóstico - Gestão Operacional Co.Nexo</h1>
+            <p>Análise consolidada das 7 respostas do formulário de diagnóstico operacional.</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Respostas Coletadas</h3>
+                <div class="value">7 Respostas</div>
+            </div>
+            <div class="stat-card" style="border-left-color: var(--accent);">
+                <h3>Gargalo Principal</h3>
+                <div class="value" style="font-size: 16px; margin-top: 5px;">Planilhas Manuais & Sobrecarga</div>
+            </div>
+            <div class="stat-card" style="border-left-color: var(--warning);">
+                <h3>Risco Operacional</h3>
+                <div class="value" style="font-size: 16px; margin-top: 5px;">Perda de Dados Históricos</div>
+            </div>
+            <div class="stat-card" style="border-left-color: var(--success);">
+                <h3>Foco da Equipe</h3>
+                <div class="value" style="font-size: 16px; margin-top: 5px;">Automação & Dashboard</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-bullseye"></i> Diagnóstico do Problema Central (Definições da Equipe)</h2>
+            <div class="quote-box">"Areia movediça, quanto mais você tenta resolver o problema, mais você afunda no problema."</div>
+            <div class="quote-box">"Um bom projeto, porém uma má infraestrutura interna."</div>
+            <div class="quote-box">"Falta de um local de gerenciamento e centralização dos dados dos mentorados."</div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h2><i class="fa-solid fa-triangle-exclamation"></i> Maiores Perdas de Tempo & Gargalos</h2>
+                <ul>
+                    <li style="margin-bottom: 12px;"><strong>Tratamento manual em Excel:</strong> Sobrecarga operacional, conflitos de horário e ociosidade na grade.</li>
+                    <li style="margin-bottom: 12px;"><strong>Risco de perda de dados:</strong> O uso exclusivo de planilhas locais já resultou na perda irreversível de dados.</li>
+                    <li style="margin-bottom: 12px;"><strong>Acompanhamento fragmentado:</strong> Informações divididas entre Word, OneDrive, papéis e planilhas desconectadas.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2><i class="fa-solid fa-desktop"></i> O que a Equipe Quer Ver na Tela Principal (Dashboard)</h2>
+                <ul>
+                    <li style="margin-bottom: 12px;">Agendamentos confirmados para o dia/semana e horários disponíveis.</li>
+                    <li style="margin-bottom: 12px;">Métricas de atendimento, horas de mentoria executadas e total de mentorados.</li>
+                    <li style="margin-bottom: 12px;">Alerta de faltas consecutivas (risco de desligamento do mentorado).</li>
+                    <li style="margin-bottom: 12px;">Taxa de formalização de negócios (MEI) e cases de sucesso.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-table"></i> Resumo Detalhado por Participante</h2>
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Participante / Carimbo</th>
+                            <th>Entrada do Contato / Funil</th>
+                            <th>Principal Gargalo / Perda de Tempo</th>
+                            <th>Onde a Informação Se Perde</th>
+                            <th>Acompanhamento Pós-Mentoria</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Resp. 1</strong><br><small>08/10/2026 15:11</small></td>
+                            <td>Funil padronizado, captação em campo e Landing Page</td>
+                            <td>Organizar e registrar tudo manualmente</td>
+                            <td>No limbo, quando o cliente não responde mensagens</td>
+                            <td>Não tem</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resp. 2</strong><br><small>08/10/2026 15:26</small></td>
+                            <td>Excel e WhatsApp Business</td>
+                            <td>Trabalho manual no Excel e controle de reagendamentos</td>
+                            <td>Apagamento de nomes/contatos e dados fragmentados</td>
+                            <td>Contato apenas no dia da visita marcada</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resp. 3</strong><br><small>08/10/2026 15:36</small></td>
+                            <td>Formulário digital (mkt.ba.senac.br/co-nexo)</td>
+                            <td>Burocracia do Excel sem banco de dados estruturado</td>
+                            <td>Perda total de 1 mês inteiro de dados devido a falhas em planilhas locais</td>
+                            <td>Fragmentado em arquivos Word/Excel</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resp. 4</strong><br><small>08/10/2026 15:36</small></td>
+                            <td>WhatsApp e planilhas</td>
+                            <td>Acessar candidato por candidato para ver faltas e mensagens</td>
+                            <td>Se perde no limbo</td>
+                            <td>Mensagens via WhatsApp</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resp. 5</strong><br><small>08/10/2026 15:57</small></td>
+                            <td>Redes sociais, WhatsApp, boca a boca e Landing Page</td>
+                            <td>Gerenciamento manual da agenda no Excel e conflitos de horários</td>
+                            <td>Erros humanos e inconsistências em planilhas/Word</td>
+                            <td>Diário de bordo pessoal no OneDrive</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resp. 6</strong><br><small>08/10/2026 17:42</small></td>
+                            <td>Landing Page -> CRM (Max faz agendamento)</td>
+                            <td>Falta de gestão automatizada (agendamento manual em Excel)</td>
+                            <td>Monitoramento do cliente e controle de faltas</td>
+                            <td>Não há acompanhamento estruturado</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resp. 7</strong><br><small>08/10/2026 17:44</small></td>
+                            <td>Landing Page -> CRM -> Contato manual pelo Max</td>
+                            <td>Análise e alimentação de planilhas manuais</td>
+                            <td>No registro dos dados dos mentorados e horários</td>
+                            <td>Sem acompanhamento intermediário entre mentorias</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

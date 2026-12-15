@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eventos</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .card-funcionario {
+        background-color: #011627;
+        padding: 20px;
+        border-radius: 5px;
+        color: aliceblue;
+      }
+
+      .card-funcionario h3 {
+        font-size: 25px;
+      }
+
+      .card-funcionario p {
+        font-size: 18px;
+      }
+
+      .card-funcionario button {
+        padding: 7px;
+        border: none;
+        border-radius: 5px;
+        width: 100%;
+        background-color: #0771c8;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card-funcionario" id="card-ana">
+      <h3>Ana Silva Gomes</h3>
+      <p>Setor: Logistica</p>
+
+      <button class="btn-desligar">Desligar funcionario</button>
+    </div>
+  </body>
+  <script>
+    const card = document.querySelector("#card-ana");
+    const botaoDesligar = document.querySelector(".btn-desligar");
+
+    // Evento1 = Destacar o card quando passar o mouse por cima
+    card.addEventListener("mouseover", () => {
+      card.style.borderColor = "#2563eb";
+      card.style.backgroundColor = "#f0fdf4";
+    });
+
+    card.addEventListener("mouseout", () => {
+      card.style.borderColor = "#ececec";
+      card.style.backgroundColor = "#011627";
+    });
+
+    // Evento2 = Remover o elemento ao clicar no botao
+    botaoDesligar.addEventListener("click", () => {
+      const confirmacao = confirm(
+        "Deseja realmente remover este colaborador do sistema?",
+      );
+      if (confirmacao) {
+        card.remove(); //remove o nó da DOM
+      }
+    });
+  </script>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "AutoGerenciador TCC - IFBA",
+  "short_name": "AutoTCC",
+  "description": "Micro-produtividade para quem trabalha e faz TCC em ADS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

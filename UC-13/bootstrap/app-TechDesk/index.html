@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechDesk | Suporte Interno</title>
+    <!-- Importação do CSS do Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-dark d-flex flex-column min-vh-100">
+    <!-- ==========================================
+        1. NAVBAR COMPONENTE
+    ========================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">💻 TechDesk | Suporte Interno</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Dashboard</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Meus Chamados</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Base de Conhecimento</a>
+                    </li>
+                    <!-- Botão que aciona a janela Modal -->
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="#" data-bs-toggle="modal" data-bs-target="#modalChamado">Abrir Novo Chamado</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+        2. PAINEL DE INDICADORES (CARDS)
+    ========================================== -->
+    <div class="container">
+        <div class="row g-3 mb-4">
+            <!-- Card: Total -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 border-start border-primary border-4">
+                    <div class="card-body">
+                        <h6 class="text-muted text-uppercase fw-bold">
+                            Total de Chamados
+                        </h6>
+                        <h2 class="fw-bold mb-0" id="ind-total">0</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card: Pendentes -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 border-start border-warning border-4">
+                    <div class="card-body">
+                        <h6 class="text-muted text-uppercase fw-bold">
+                            Chamados Pendentes
+                        </h6>
+                        <h2 class="fw-bold mb-0" id="ind-pendentes">0</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card: Resolvidos -->
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="card shadow-sm border-0 border-start border-success border-4 bg-white">
+                    <div class="card-body">
+                        <h6 class="text-muted text-uppercase fw-bold">
+                            Chamados Resolvidos
+                        </h6>
+                        <h2 class="fw-bold mb-0" id="ind-resolvidos">0</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             3. TABELA DE DADOS
+             ========================================== -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white py-3">
+                        <h5 class="mb-0 fw-bold">Status dos Chamados</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>ID do Chamado</th>
+                                        <th>Solicitante</th>
+                                        <th>Problema</th>
+                                        <th>Prioridade</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <!-- O JavaScript injeta as linhas aqui dentro -->
+                                <tbody id="corpo-tabela"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>   
+    <!-- ==========================================
+         4. MODAL DE CADASTRO (Oculto por padrão)
+         ========================================== -->
+    <div class="modal fade" id="modalChamado" tabindex="-1" aria-labelledby="modalChamadoLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark text-white border border-secondary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title fw-bold" id="modalChamadoLabel">
+                        💻 Cadastrar Novo Chamado
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nomeSolicitante" class="form-label fw-bold">Nome do Solicitante</label>
+                            <input type="text" class="form-control bg-secondary text-white border-0" id="nomeSolicitante" required autocomplete="off" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="decricaoProblema" class="form-label fw-bold">Decrição do Problema</label>
+                            <textarea type="text" class="form-control bg-secondary text-white border-0" id="decricaoProblema" required autocomplete="off" rows="3"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label for="nivelPrioridade" class="form-label fw-bold ">Nível de Prioridade</label>
+                            <select class="form-select bg-secondary text-white border-0">
+                                <option selected>Selecione...</option>
+                                <option value="1">Baixa</option>
+                                <option value="2">Média</option>
+                                <option value="3">Alta</option>
+                            </select>
+
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-bold mt-3">
+                            Confirmar Chamado
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         5. TOAST DE NOTIFICAÇÃO (Fixo no canto)
+         ========================================== -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="toastSucesso" class="toast align-items-center text-bg-success border-0" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-bold">
+                    ✅ Chamado registrado com sucesso!
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Fechar"></button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="mt-auto py-3 bg-dark text-white text-center">
+        <span>Sistema de Suporte Interno - Departamento de TI</span>
+    </footer>
+
+    <!-- Importação do JavaScript do Bootstrap (Obrigatório para Modal, Menu e Toast) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Importação do nosso arquivo lógico -->
+    <script src="app.js"></script>
+    
+</body>
+</html>

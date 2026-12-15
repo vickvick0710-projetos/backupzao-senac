@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Day</title>
+</head>
+<body>
+    <!-- cabeçalho -->
+    <header class="main-header">
+        <nav aria-label="Navegação Principal">
+            <div class="logo">TechDay<span>2026</span></div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#palestrantes">Palestrantes</a></li>
+                <li><a href="#cronograma">Cronograma</a></li>
+                <li><a href="#inscreva-se" class="btn-nav">Inscreva-se</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section/Primeira Seção p/conteudo q precisa de destaque -->
+        <section id="sobre" class="hero">
+            <h1>Conectando mentes ao futuro da tecnologia!</h1>
+            <p>15 de Maio de 2026 | Online & Gratuito</p>
+            <a href="#inscreva-se" class="cta-button">Garantir minha vaga</a>
+        </section>
+
+        <!-- grade de palestrantes -->
+        <section id="palestrantes" class="palestras">
+            <h2>Palestrantes confirmados</h2>
+            <div class="palestras-grid">
+
+                <!-- card 01 -->
+                <figure class="palestra-card">
+                    <img src="https://cdn.britannica.com/78/73178-050-00309E51/George-W-Bush.jpg" alt="George W. Bush" title="George W. Bush" width="300px" height="auto">
+                    <figcaption>
+                        <strong>George W. Bush</strong>
+                        <span>Especialista em I.O.T</span>
+                    </figcaption>
+                </figure>
+
+                <!-- card 02 -->
+                <figure class="palestra-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Official_portrait_of_Barack_Obama.jpg" alt="Obama" title="Obama" width="300px" height="auto">
+                    <figcaption>
+                        <strong>B. Obama</strong>
+                        <span>Especialista em I.A</span>
+                    </figcaption>
+                </figure>
+
+                <!-- card 03 -->
+                <figure class="palestra-card">
+                    <img src="https://marinasilva.org.br/wp-content/uploads/2022/08/01_marina_profile_1-980x980.png" alt="Marina Silva" title="Marina Silva" width="300px" height="auto">
+                    <figcaption>
+                        <strong>Marina Silva</strong>
+                        <span>Especialista em E.S.G Tech     </span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Formulário -->
+         <section id="inscreva-se" class="registration">
+            <div class="form-container">
+                <h2>Faça a sua inscrição</h2>
+                <form action="#" method="post">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" nome="nome" id="nome" required>
+
+                    <label for="email">Digite seu e-mail:</label>
+                    <input type="email" nome="email" id="email" required>
+
+                    <button type="submit" class="submit-btn">Confirmar Inscrição</button>
+                </form>
+            </div>
+         </section>
+    </main>
+    <footer>
+        <p>&copy; TechDay Event | Direitos reservados - 2026</p>
+    </footer>
+</body>
+</html>

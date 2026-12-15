@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação de DOM</title>
+    <style>
+        body{
+            background-color: #011627;
+            color: #ececec;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1{
+            font-size: 50px;
+            margin-top: 100px;
+            color: yellow;
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            gap: 50px;
+            margin-top: 50px;
+        }
+        .card{
+            padding: 50px;
+            background-color: #ececec;
+            color: #555;
+            border-radius: 5px;
+        }
+
+        .destaque{
+            font-weight: 200;
+            color: aqua;
+            font-size: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="main-title">Simulador de reajuste de salário</h1>
+    <div class="container">
+        <div id="cd01" class="card">Cartão 01</div>
+        <div id="cd02" class="card">Cartão 02</div>
+        <div id="cd03" class="card">Cartão 03</div>
+    </div>
+</body>
+<script>
+    //Busquei um elemento pelo ID
+    // o querySelector() me permite buscar um elemento em especifico
+    let tituloNovo = document.querySelector("#main-title")
+
+    //getElementById: buscar elemento html por ID
+    let card1= document.getElementById('cd01')
+    let card2= document.getElementById('cd02')
+    let card3= document.getElementById('cd03')
+
+
+    //manipuladno o conteudo
+    // o innerText permite fazer a alteração de um conteudo
+    //tituloNovo.innerText = 'Manipulação de Documento HTML'
+
+    //inserindo texto novo
+    card1.innerText = "Bia"
+    card2.innerText = "Deyson Tabareu"
+    card3.innerText = "Victor"
+
+
+
+    //alterando a cor via javaScript
+    //tituloNovo.style.color = 'orange'
+
+    //tituloNovo.classList.add("destaque")
+
+    //console.log (tituloNovo)
+</script>
+</html>

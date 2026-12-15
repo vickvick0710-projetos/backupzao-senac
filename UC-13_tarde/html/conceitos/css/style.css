@@ -1,0 +1,22 @@
+.patio{
+    display: flex;
+    background-color: #ddd;
+    padding: 10px;
+    height: 500px;
+    justify-content: right; /*Alinhamento a direita*/
+    justify-content: flex-end; /*Alinhamento ao fim*/
+    justify-content: space-around; /*Espaço igual entre os itens*/
+    justify-content: space-between; /*Espelhamento com ao máximo*/
+    justify-content: left;  /*Alinhamento a esquerda*/
+    justify-content: flex-start; /*Alinhamento no inicio*/
+}
+
+.carro{
+    font-size: 60px;
+    background-color: white;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}

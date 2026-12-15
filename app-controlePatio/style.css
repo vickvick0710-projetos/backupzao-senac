@@ -1,0 +1,118 @@
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+
+  background-color: #f1f5f9;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding: 40px 20px;
+}
+
+.painel {
+  background-color: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+  width: 100%;
+
+  max-width: 500px;
+}
+
+header h2 {
+  color: #1e293b;
+
+  margin-top: 0;
+}
+
+#form-entrada {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 24px;
+}
+
+#placa-input {
+  flex: 1;
+
+  padding: 10px;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 6px;
+
+  text-transform: uppercase;
+}
+
+button {
+  background-color: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-saida {
+  background-color: #ef4444;
+
+  font-size: 0.85rem;
+
+  padding: 6px 12px;
+}
+
+.btn-saida:hover {
+  background-color: #dc2626;
+}
+
+/* Estilo da lista gerada pelo Array */
+
+ul {
+  list-style: none;
+
+  padding: 0;
+
+  margin: 0;
+}
+
+li {
+  background-color: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  padding: 12px;
+
+  margin-bottom: 8px;
+
+  border-radius: 6px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  font-weight: bold;
+
+  color: #334155;
+}

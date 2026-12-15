@@ -1,0 +1,103 @@
+Projeto | Portifolio
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio profissional de um Desenvolvedor de Sistemas focado em acessibilidade e código semântico.">
+    <title>Portfólio Profissional | Diego </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header role="banner" class="main-header">
+        <nav aria-label="Navegação Principal">
+            <div class="logo">Dev<span>Portfolio</span></div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main id="content">
+       
+        <section id="sobre" aria-labelledby="titulo-sobre">
+            <div class="container">
+                <h2 id="titulo-sobre">Sobre Mim</h2>
+                <article>
+                    <img src="./img/avatar-design.png" alt="Foto de perfil de [Diego], um jovem profissional sorrindo em um escritório." class="profile-img">
+                    <p>Olá! Sou um entusiasta de tecnologia focado em transformar problemas complexos em interfaces simples e acessíveis. Atualmente, curso Desenvolvimento de Sistemas e busco minha primeira oportunidade no mercado.</p>
+                </article>
+            </div>
+        </section>
+ 
+        <section id="habilidades" aria-labelledby="titulo-habilidades">
+            <div class="container">
+                <h2 id="titulo-habilidades">Minhas Habilidades</h2>
+                <ul class="skills-grid">
+                    <li>HTML5 Semântico</li>
+                    <li>CSS3 (Flexbox & Grid)</li>
+                    <li>JavaScript Moderno</li>
+                    <li>Design Responsivo</li>
+                    <li>Acessibilidade Web (WCAG)</li>
+                </ul>
+            </div>
+        </section>
+ 
+        <section id="projetos" aria-labelledby="titulo-projetos">
+            <div class="container">
+                <h2 id="titulo-projetos">Projetos em Destaque</h2>
+                <div class="project-wrapper">
+                   
+                    <article class="project-card">
+                        <h3>TechDay Landing Page</h3>
+                        <p>Site desenvolvido para um evento de tecnologia com foco em conversão e validação W3C.</p>
+                        <a href="#" aria-label="Ver detalhes do projeto TechDay">Ver Detalhes</a>
+                    </article>
+ 
+                    <article class="project-card">
+                        <h3>RH Manager System</h3>
+                        <p>Interface de gestão de colaboradores criada para praticar lógica em JavaScript.</p>
+                        <a href="#" aria-label="Ver detalhes do projeto RH Manager">Ver Detalhes</a>
+                    </article>
+ 
+                </div>
+            </div>
+        </section>
+ 
+        <section id="contato" aria-labelledby="titulo-contato">
+            <div class="container">
+                <h2 id="titulo-contato">Vamos Conversar?</h2>
+                <p class="titulo-c">Sinta-se à vontade para me contatar através do formulário abaixo ou pelas redes sociais.</p>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail para contato:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 [Diego]. Desenvolvido com HTML semântico e acessibilidade.</p>
+            <div class="social-links">
+                <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </footer>
+ 
+</body>
+</html>
+ 

@@ -1,0 +1,71 @@
+/* ==========================================
+           ARQUIVO: style.css (Simulado)
+           ========================================== */
+body {
+  background-color: #f4f6f8;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+ 
+/* Estilização das Colunas Kanban */
+.kanban-col {
+  min-height: 75vh;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition:
+    background-color 0.2s ease,
+    border 0.2s ease;
+  border: 2px dashed transparent; /* Preparação para o visual de arrastar */
+}
+ 
+.col-a-fazer {
+  background-color: #f8fafc;
+  border-top: 5px solid #64748b;
+}
+.col-em-andamento {
+  background-color: #f0f9ff;
+  border-top: 5px solid #0ea5e9;
+}
+.col-concluido {
+  background-color: #f0fdf4;
+  border-top: 5px solid #22c55e;
+}
+ 
+/* Estilo ativado quando o usuário arrasta um card por cima da coluna */
+.kanban-col.drag-over {
+  background-color: #e2e8f0;
+  border: 2px dashed #94a3b8;
+  opacity: 0.8;
+}
+ 
+/* Estilo dos Cards Arrastáveis */
+.kanban-card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  border: 1px solid #e2e8f0;
+  cursor: grab; /* Cursor de mão aberta */
+}
+ 
+.kanban-card:active {
+  cursor: grabbing; /* Cursor de mão fechada ao segurar */
+}
+ 
+.kanban-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+ 
+/* Efeito no card ORIGINAL enquanto ele está sendo arrastado */
+.kanban-card.dragging {
+  opacity: 0.4;
+  transform: scale(0.95);
+}
+ 
+.badge-dificuldade {
+  font-size: 0.75rem;
+  padding: 5px 8px;
+}

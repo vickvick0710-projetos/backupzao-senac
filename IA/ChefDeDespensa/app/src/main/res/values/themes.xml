@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema Principal do Chef de Despensa (Material 3) -->
+    <style name="Theme.ChefDeDespensa" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Cores Primárias -->
+        <item name="colorPrimary">@color/primary_forest_green</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+
+        <!-- Cores Secundárias (Terracota) -->
+        <item name="colorSecondary">@color/secondary_terracotta</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Fundo e Superfícies -->
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/surface_card</item>
+
+        <!-- Barra de Status e Navegação -->
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

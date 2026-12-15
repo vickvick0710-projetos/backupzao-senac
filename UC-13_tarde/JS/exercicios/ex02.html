@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex02</title>
+    <style>
+        body{
+            background-color: #011627;
+            color: #ececec;
+            display: flex;
+            justify-content: center;
+        }
+        h1{
+            font-size: 50px;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simulador de reajuste de salário</h1>
+</body>
+<script>
+    //variaveis
+    let salarioAtual = Number(prompt("Digite seu salário atual R$: "))
+    let perAumento = Number(prompt("Qual o percentual de aumento: "))
+
+    //calculado
+    let valorAumento = salarioAtual + (perAumento / 100)
+    let novoSalario = salarioAtual + valorAumento
+
+    //retorno
+    alert(`Seu salário sofreu um reajuste de R$ ${valorAumento}, agora você vai receber o valor de R$ ${novoSalario}!`)
+</script>
+</html>

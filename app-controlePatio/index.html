@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Pátio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="painel">
+        <header>
+            <h2>🚛 Controle de Pátio</h2>
+            <p>Veículos atualmente no pátio: <strong id="contador-frota">0</strong></p>
+        </header>
+
+        <form id="form-entrada">
+            <input type="text" id="placa-input" placeholder="Digite a placa (Ex: ABC-1234)" required autocomplete="off">
+            <button type="submit">Registrar Entrada</button>
+        </form>
+
+        <div class="lista-container">
+            <h3>Veículos Estacionados:</h3>
+            <!-- A lista (ul) começa vazia e o JS vai preenchê-la -->
+            <ul id="lista-veiculos"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

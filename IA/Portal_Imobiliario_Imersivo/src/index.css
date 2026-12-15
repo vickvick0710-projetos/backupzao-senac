@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Montserrat', 'Lato', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', 'Playfair Display', serif;
+    letter-spacing: 0.05em;
+  }
+}
+
+@layer components {
+  /* Botões de Ação Principal (CTA) conforme Guia de Marca */
+  .btn-primary {
+    @apply bg-terracota hover:bg-terracota-dark text-white font-medium px-6 py-3 rounded-md transition-all duration-300 shadow-md hover:shadow-prime-hover inline-flex items-center justify-center gap-2 tracking-wide uppercase text-sm;
+  }
+
+  /* Botões Secundários de Elegância */
+  .btn-outline {
+    @apply border border-oliva text-oliva hover:bg-oliva hover:text-white font-medium px-6 py-3 rounded-md transition-all duration-300 inline-flex items-center justify-center gap-2 tracking-wide uppercase text-sm;
+  }
+
+  /* Botão de Destaque Ouro Velho */
+  .btn-gold {
+    @apply bg-ouro hover:bg-ouro-dark text-oliva-dark font-semibold px-6 py-3 rounded-md transition-all duration-300 shadow-sm inline-flex items-center justify-center gap-2 tracking-wide uppercase text-sm;
+  }
+
+  /* Badges e Selos de Qualidade */
+  .badge-prime {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-ouro/20 text-oliva border border-ouro/40;
+  }
+
+  .badge-terracota {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-terracota/10 text-terracota border border-terracota/30;
+  }
+}
